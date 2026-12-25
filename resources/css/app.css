@@ -1,0 +1,58 @@
+@import 'tailwindcss';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --font-serif: Georgia, 'Times New Roman', serif;
+    /* Deep green + cream — calm focus */
+    --color-forest-50: #f2f7f0;
+    --color-forest-100: #e2efe0;
+    --color-forest-200: #c3dec2;
+    --color-forest-300: #97c298;
+    --color-forest-400: #66a16a;
+    --color-forest-500: #448347;
+    --color-forest-600: #326737;
+    --color-forest-700: #28522e;
+    --color-forest-800: #14532d;
+    --color-forest-900: #0f4023;
+    --color-forest-950: #052e16;
+    --color-cream-50: #fffbeb;
+    --color-cream-100: #fef3c7;
+    --color-cream-200: #fde68a;
+    --color-cream-300: #fcd34d;
+}
+
+html { scroll-behavior: smooth; }
+body { background: #fffbeb; color: #1c2a1e; overflow-x: hidden; }
+
+.sf-gradient { background: linear-gradient(160deg, #052e16 0%, #0f4023 42%, #14532d 74%, #166534 100%); }
+.sf-gradient-soft { background: linear-gradient(120deg, #14532d, #166534 60%, #15803d); }
+.sf-hero-overlay { background: linear-gradient(100deg, rgba(5,46,22,.94) 0%, rgba(15,64,35,.86) 46%, rgba(20,83,45,.45) 78%, rgba(20,83,45,.18) 100%); }
+
+.sf-wrap { @apply mx-auto w-full max-w-[1240px] px-4 sm:px-6 lg:px-8; }
+.sf-eyebrow { @apply inline-flex items-center gap-2 rounded-full px-3 py-1 text-[11px] font-extrabold uppercase tracking-[.16em]; }
+.sf-btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-extrabold transition disabled:cursor-not-allowed disabled:opacity-50; }
+.sf-btn-primary { @apply text-[#fef3c7] shadow-[0_12px_28px_-8px_rgba(20,83,45,.65)] hover:brightness-110 active:scale-[.99]; background: linear-gradient(120deg, #14532d, #166534 60%, #15803d); }
+.sf-btn-cream { @apply bg-[#fef3c7] text-[#14532d] shadow-[0_12px_28px_-10px_rgba(5,46,22,.5)] hover:bg-white; }
+.sf-btn-outline { @apply border border-[#14532d]/30 bg-white text-[#14532d] hover:border-[#14532d]; }
+.sf-card { @apply rounded-[20px] border border-[#14532d]/10 bg-white shadow-[0_2px_10px_rgba(5,46,22,.05)]; }
+.sf-card-hover { @apply transition duration-300 hover:-translate-y-1 hover:shadow-[0_24px_48px_-16px_rgba(20,83,45,.35)]; }
+.sf-chip { @apply inline-flex shrink-0 items-center whitespace-nowrap gap-1.5 rounded-full px-4 py-2 text-sm font-bold transition; }
+
+/* Backend panel */
+.sf-input { @apply w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-[#14532d] focus:ring-4 focus:ring-[#14532d]/15; }
+.sf-label { @apply mb-1.5 block text-[13px] font-semibold text-slate-700; }
+.sf-pbtn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-bold transition disabled:cursor-not-allowed disabled:opacity-50; }
+.sf-pbtn-primary { @apply text-[#fef3c7] shadow-[0_8px_20px_rgba(20,83,45,.35)] hover:brightness-110; background: linear-gradient(120deg, #14532d, #166534 60%, #15803d); }
+.sf-pbtn-ghost { @apply border border-slate-300 bg-white text-slate-800 hover:border-[#14532d] hover:text-[#14532d]; }
+.sf-pbtn-danger { @apply border border-red-200 bg-red-50 text-red-700 hover:bg-red-100; }
+.sf-th { @apply px-3.5 py-3 text-left text-[11px] font-extrabold uppercase tracking-[.08em] text-slate-500; }
+.sf-td { @apply px-3.5 py-3.5 text-sm text-slate-700; }
+.sf-table-wrap { @apply overflow-x-auto; }
+.sf-table { @apply w-full min-w-[640px] border-collapse; }
+.sf-table tbody tr { @apply border-t border-slate-100 transition hover:bg-[#f2f7f0]; }
+.sf-badge { @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-extrabold uppercase tracking-wide; }
+.sf-error { @apply mt-1 block text-xs font-semibold text-red-600; }
+.sf-navlink { @apply flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-semibold text-emerald-50/85 transition hover:bg-white/10 hover:text-white; }
+.sf-navlink-active { @apply bg-[#fef3c7] text-[#14532d] font-extrabold shadow-[0_8px_20px_rgba(5,46,22,.35)] hover:bg-[#fef3c7] hover:text-[#14532d]; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
